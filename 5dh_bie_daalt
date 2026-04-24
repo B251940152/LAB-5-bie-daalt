@@ -1,0 +1,56 @@
+class Uvchtun {
+
+    private String ner;
+    private String ovog;
+    private int nas;
+    private String uvchin;
+    private double onosh; 
+
+    public Uvchtun() {
+        this.ner = "Todorhogui";
+        this.ovog = "Todorhogui";
+        this.nas = 0;
+        this.uvchin = "Baihgui";
+        this.onosh = 0;
+    }
+
+    public Uvchtun(String ner, String ovog, int nas, String uvchin, double onosh) {
+        this.ner = ner;
+        this.ovog = ovog;
+        this.nas = nas;
+        this.uvchin = uvchin;
+        this.onosh = onosh;
+    }
+
+    public double onoshAvah() {
+        return onosh;
+    }
+
+    public void medeellevleh() {
+        System.out.println("Ner: " + ner);
+        System.out.println("Ovog: " + ovog);
+        System.out.println("Nas: " + nas);
+        System.out.println("Uvchin: " + uvchin);
+        System.out.println("Onoshiin unelgee: " + onosh);
+    }
+
+  public void shalgah() {
+    if (onosh >= 60 && onosh <= 100) {
+        System.out.println("Zurhnii tsohilt heviin");
+    } else if (onosh < 60) {
+        System.out.println("Zurhnii tsohilt baga udaan ");
+    } else {
+        System.out.println("Zurhnii tsohilt hurdan");
+    }
+}
+}
+
+public class Main {
+    public static void main(String[] args) {
+
+        Uvchtun uvchtun1 = new Uvchtun("Odjargal", "Adilbish", 45, "Zurhnii uvchin", 65);
+
+        uvchtun1.medeellevleh();
+        uvchtun1.shalgah();
+    }
+}
